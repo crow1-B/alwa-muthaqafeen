@@ -1,7 +1,3 @@
-// ===== Order buttons (Home page) =====
-// Every "اطلب الآن" button keeps its own message in data-message.
-// One function reads that message and shows it in an alert.
-
 function showOrderMessage(event) {
     let button = event.target;
     let message = button.getAttribute("data-message");
@@ -15,10 +11,9 @@ for (let i = 0; i < orderButtons.length; i++) {
 }
 
 
-// ===== Contact form validation (Contact page) =====
 
 function validateForm(event) {
-    event.preventDefault(); // stop the page from reloading
+    event.preventDefault();
 
     let name = document.getElementById("name").value.trim();
     let email = document.getElementById("email").value.trim();
@@ -43,7 +38,6 @@ function validateForm(event) {
 
 let contactForm = document.getElementById("contactForm");
 
-// The form exists only on contact.html, so check before using it
 if (contactForm) {
     contactForm.addEventListener("submit", validateForm);
 }
